@@ -11,6 +11,8 @@ from selenium.webdriver.support import expected_conditions as EC
 
 import re
 
+import utils.transport
+import utils.session
 chromedriver_path = "/Users/jaspreetSinghSodhi/downloads/chromedriver"
 
 chrome_options = Options()
